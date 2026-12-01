@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="assets/banner.svg" alt="OpGhostone" width="100%" />
-</div>
-
 <h3 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="28" alt="" /> Olá, eu sou o Matheus</h3>
 
 <p align="center">Estudante de programação com interesse em desenvolvimento web e cibersegurança.</p>
