@@ -12,6 +12,9 @@
   <a href="https://github.com/OpGhostone/ghost-one-chat">
     <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=OpGhostone&repo=ghost-one-chat&theme=dracula" alt="ghost-one-chat" />
   </a>
+</div>
+
+<div align="center">
   <a href="https://github.com/OpGhostone/RESTaurante">
     <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=OpGhostone&repo=RESTaurante&theme=dracula" alt="RESTaurante" />
   </a>
@@ -35,6 +38,9 @@
 
 <div align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api?username=opghostone&show_icons=true&theme=dracula&card_width=500" alt="GitHub Stats" title="GitHub Stats" />
+</div>
+
+<div align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=opghostone&layout=compact&theme=dracula&card_width=500" alt="Linguagens mais usadas" title="Linguagens mais usadas" />
 </div>
 
